@@ -1,0 +1,357 @@
+/* Transactions Page */
+
+.transactions-page {
+  width: 100%;
+}
+
+/* Page Header */
+
+.transactions-header {
+  margin-bottom: 25px;
+}
+
+.transactions-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #142039;
+  margin-bottom: 10px;
+}
+
+.transactions-header p {
+  font-size: 14px;
+  color: #788497;
+}
+
+/* Actions Card */
+
+.transactions-actions {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+
+  box-shadow: 0 4px 15px #14203906;
+}
+
+/* Current Balance */
+
+.transactions-balance {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+  margin-bottom: 25px;
+}
+
+.transactions-balance p {
+  color: #788497;
+  font-size: 15px;
+}
+
+.transactions-balance h2 {
+  font-size: 26px;
+  color: #1d70ed;
+}
+
+/* Action Buttons */
+
+.transactions-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.transactions-deposit-btn,
+.transactions-withdraw-btn {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 15px;
+
+  border: none;
+  border-radius: 7px;
+
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Deposit Button */
+
+.transactions-deposit-btn {
+  background-color: #16ad75;
+}
+
+.transactions-deposit-btn:hover {
+  background-color: #11925f;
+}
+
+/* Withdraw Button */
+
+.transactions-withdraw-btn {
+  background-color: #ff535c;
+}
+
+.transactions-withdraw-btn:hover {
+  background-color: #e7414a;
+}
+
+/* Transaction History */
+
+.transactions-history {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+
+  box-shadow: 0 4px 15px #14203906;
+}
+
+.transactions-history h3 {
+  color: #142039;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+/* Table */
+
+.transactions-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.transactions-table th {
+  background-color: #f5f7fa;
+  color: #788497;
+  font-weight: 500;
+  text-align: left;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 17px 15px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.transactions-table td {
+  color: #142039;
+}
+
+.transactions-table tbody tr:hover {
+  background-color: #f8faff;
+}
+
+.transactions-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Transaction Colors */
+
+.transactions-table .transactions-positive {
+  color: #16a36a;
+  font-weight: 500;
+}
+
+.transactions-table .transactions-negative {
+  color: #e54e55;
+  font-weight: 500;
+}
+
+/* Modal Overlay */
+
+.transactions-overlay {
+  position: fixed;
+  inset: 0;
+
+  background-color: #00000070;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  z-index: 1000;
+}
+
+/* Modal */
+
+.transactions-modal {
+  width: 420px;
+  max-width: 100%;
+
+  background-color: white;
+  border-radius: 14px;
+  padding: 28px;
+
+  box-shadow: 0 10px 40px #00000025;
+}
+
+/* Modal Header */
+
+.transactions-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 25px;
+}
+
+.transactions-modal-header h2 {
+  font-size: 21px;
+  color: #142039;
+}
+
+.transactions-modal-header button {
+  border: none;
+  background: transparent;
+  color: #788497;
+  cursor: pointer;
+}
+
+/* Modal Icon */
+
+.transactions-modal-icon {
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  margin: 0 auto 25px;
+}
+
+.transactions-modal-icon.deposit {
+  background-color: #dff7eb;
+  color: #16a36a;
+}
+
+.transactions-modal-icon.withdraw {
+  background-color: #ffe5e5;
+  color: #e54e55;
+}
+
+/* Modal Input */
+
+.transactions-modal label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.transactions-modal input {
+  width: 100%;
+  height: 48px;
+
+  padding: 12px 15px;
+
+  border: 1px solid #dfe4eb;
+  border-radius: 7px;
+  outline: none;
+
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.transactions-modal input:focus {
+  border-color: #1d70ed;
+  box-shadow: 0 0 0 3px #1d70ed12;
+}
+
+/* Error Message */
+
+.transactions-error {
+  color: #e53935;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* Confirm Button */
+
+.transactions-confirm {
+  width: 100%;
+  height: 47px;
+
+  border: none;
+  border-radius: 7px;
+
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.transactions-confirm.deposit {
+  background-color: #16ad75;
+}
+
+.transactions-confirm.withdraw {
+  background-color: #ff535c;
+}
+
+/* Cancel Button */
+
+.transactions-cancel {
+  width: 100%;
+  height: 45px;
+
+  margin-top: 12px;
+
+  border: 1px solid #dfe4eb;
+  border-radius: 7px;
+
+  background-color: white;
+  color: #788497;
+
+  cursor: pointer;
+}
+
+.transactions-cancel:hover {
+  background-color: #f4f7fb;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+  .transactions-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .transactions-balance {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .transactions-actions,
+  .transactions-history {
+    padding: 15px;
+  }
+
+  .transactions-header h1 {
+    font-size: 22px;
+  }
+
+  .transactions-table {
+    font-size: 12px;
+  }
+
+}

@@ -1,0 +1,285 @@
+/* Dashboard Page */
+
+.dashboard-page {
+  width: 100%;
+}
+
+/* Dashboard Header */
+
+.dashboard-header {
+  margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #142039;
+  margin-bottom: 10px;
+}
+
+.dashboard-header p {
+  font-size: 14px;
+  color: #788497;
+}
+
+/* Balance Cards Container */
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+/* Balance Cards */
+
+.dashboard-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  min-height: 160px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+
+  box-shadow: 0 4px 15px #14203906;
+}
+
+.dashboard-card p {
+  color: #788497;
+  font-size: 14px;
+}
+
+.dashboard-card h2 {
+  color: #142039;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+/* Account Balance Card */
+
+.dashboard-card.balance-card {
+  background: linear-gradient(
+    135deg,
+    #2682fa,
+    #1462df
+  );
+
+  color: white;
+}
+
+.balance-card p {
+  color: #e1edff;
+}
+
+.balance-card h2 {
+  color: white;
+  font-size: 32px;
+}
+
+/* Deposit & Withdrawal Icons */
+
+.dashboard-icon {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+}
+
+.deposit-icon {
+  background-color: #dff7eb;
+  color: #16a36a;
+}
+
+.withdrawal-icon {
+  background-color: #ffe5e5;
+  color: #e54e55;
+}
+
+/* Dashboard Bottom */
+
+.dashboard-bottom {
+  display: grid;
+  grid-template-columns: 2.2fr 1fr;
+  gap: 20px;
+}
+
+/* Recent Transactions */
+
+.dashboard-transactions {
+  background-color: white;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+
+  box-shadow: 0 4px 15px #14203906;
+}
+
+/* Table Header */
+
+.dashboard-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-bottom: 22px;
+}
+
+.dashboard-table-header h3 {
+  font-size: 17px;
+  color: #142039;
+}
+
+.dashboard-table-header a {
+  color: #1765d8;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.dashboard-table-header a:hover {
+  text-decoration: underline;
+}
+
+/* Transactions Table */
+
+.dashboard-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.dashboard-table th {
+  background-color: #f5f7fa;
+  color: #788497;
+  font-weight: 500;
+  text-align: left;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.dashboard-table td {
+  color: #142039;
+}
+
+.dashboard-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.dashboard-table tbody tr:hover {
+  background-color: #f8faff;
+}
+
+/* Transaction Colors */
+
+.dashboard-table .dashboard-positive {
+  color: #16a36a;
+}
+
+.dashboard-table .dashboard-negative {
+  color: #e54e55;
+}
+
+/* Bank Information Card */
+
+.dashboard-info {
+  background: linear-gradient(
+    145deg,
+    #eaf3ff,
+    #e1edfc
+  );
+
+  border-radius: 12px;
+  padding: 30px 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  gap: 20px;
+}
+
+.dashboard-bank-icon {
+  color: #83b2f4;
+}
+
+.dashboard-info h3 {
+  font-size: 17px;
+  color: #142039;
+  line-height: 1.5;
+}
+
+.dashboard-info p {
+  color: #788497;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1100px) {
+
+  .dashboard-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-info {
+    min-height: 220px;
+  }
+
+}
+
+@media (max-width: 900px) {
+
+  .dashboard-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .balance-card {
+    grid-column: 1 / -1;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-header h1 {
+    font-size: 22px;
+  }
+
+  .dashboard-card {
+    padding: 20px;
+  }
+
+  .dashboard-transactions {
+    padding: 15px;
+  }
+
+  .dashboard-table-header h3 {
+    font-size: 14px;
+  }
+
+}

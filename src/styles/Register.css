@@ -1,0 +1,210 @@
+/* Register Page */
+
+.register-page {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Left Side */
+
+.register-left {
+  width: 47%;
+  min-height: 100vh;
+
+  background-image: url("../assets/bank-background.png");
+  background-size: cover;
+  background-position: left center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding-top: 90px;
+}
+
+/* MiniBank Logo */
+
+.register-brand {
+  color: white;
+  text-align: center;
+}
+
+.register-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.register-logo h2 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.register-brand p {
+  margin-top: 15px;
+  font-size: 15px;
+  color: #dbeaff;
+}
+
+/* Right Side */
+
+.register-right {
+  width: 53%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+}
+
+/* Register Form */
+
+.register-form {
+  width: 100%;
+  max-width: 450px;
+}
+
+.register-form h1 {
+  font-size: 30px;
+  color: #142039;
+  margin-bottom: 12px;
+}
+
+.register-subtitle {
+  font-size: 14px;
+  color: #7b8494;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* Inputs */
+
+.register-input-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  border: 1px solid #dfe4eb;
+  border-radius: 7px;
+
+  padding: 0 15px;
+  height: 50px;
+  margin-bottom: 20px;
+
+  color: #8491a3;
+  background-color: white;
+}
+
+.register-input-group:focus-within {
+  border-color: #1d70ed;
+  box-shadow: 0 0 0 3px #1d70ed12;
+}
+
+.register-input-group input {
+  width: 100%;
+  min-width: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+  font-size: 14px;
+  color: #142039;
+}
+
+.register-input-group input::placeholder {
+  color: #8491a3;
+}
+
+/* Show Password */
+
+.register-eye {
+  display: flex;
+  align-items: center;
+
+  border: none;
+  background: transparent;
+
+  color: #8491a3;
+  cursor: pointer;
+}
+
+/* Error Message */
+
+.register-error {
+  color: #e53935;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* Register Button */
+
+.register-button {
+  width: 100%;
+  height: 48px;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #1d70ed;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.register-button:hover {
+  background-color: #125ac7;
+}
+
+/* Footer */
+
+.register-footer {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 13px;
+  color: #7b8494;
+}
+
+.register-footer a {
+  margin-left: 6px;
+  color: #1765d8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .register-left {
+    display: none;
+  }
+
+  .register-right {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px;
+  }
+
+  .register-form {
+    max-width: 400px;
+  }
+  .register-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+}

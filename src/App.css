@@ -1,0 +1,45 @@
+/* Main Bank Layout */
+
+.bank-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f4f7fb;
+}
+
+/* Main Content */
+
+.bank-content {
+  margin-left: 240px;
+  width: calc(100% - 240px);
+
+  min-height: 100vh;
+  min-width: 0;
+
+  padding: 10px 30px 30px;
+}
+
+/* Temporary Pages */
+
+.temporary-page h1 {
+  font-size: 28px;
+  color: #142039;
+  margin-bottom: 10px;
+}
+
+.temporary-page p {
+  color: #788497;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .bank-content {
+    margin-left: 70px;
+    width: calc(100% - 70px);
+    padding: 10px 15px 20px;
+  }
+
+}

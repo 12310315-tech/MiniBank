@@ -1,0 +1,92 @@
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  margin-bottom: 15px;
+}
+
+/* User Section */
+
+.navbar-user {
+  position: relative;
+}
+
+.navbar-user-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  border: none;
+  background: transparent;
+
+  color: #142039;
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+/* User Avatar */
+
+.navbar-avatar {
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background-color: #dceaff;
+  color: #1d70ed;
+}
+
+/* Dropdown Menu */
+
+.navbar-dropdown {
+  position: absolute;
+  top: 48px;
+  right: 0;
+
+  width: 180px;
+  padding: 7px;
+
+  background-color: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 8px;
+
+  box-shadow: 0 5px 20px #00000012;
+
+  z-index: 200;
+}
+
+.navbar-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 5px;
+
+  background: transparent;
+  color: #142039;
+
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.navbar-dropdown button:hover {
+  background-color: #edf4ff;
+  color: #1d70ed;
+}

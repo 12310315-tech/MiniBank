@@ -1,0 +1,246 @@
+/* Login Page */
+
+.login-page {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Left Side */
+
+.login-left {
+  width: 47%;
+  min-height: 100vh;
+
+  background-image: url("../assets/bank-background.png");
+  background-size: cover;
+  background-position: left center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding-top: 90px;
+}
+
+/* MiniBank Logo */
+
+.login-brand {
+  color: white;
+  text-align: center;
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.login-logo h2 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.login-brand p {
+  margin-top: 15px;
+  font-size: 15px;
+  color: #dbeaff;
+}
+
+/* Right Side */
+
+.login-right {
+  width: 53%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Login Form */
+
+.login-form {
+  width: 100%;
+  max-width: 450px;
+}
+
+.login-form h1 {
+  font-size: 30px;
+  color: #142039;
+  margin-bottom: 12px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #7b8494;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* Inputs */
+
+.login-input-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  border: 1px solid #dfe4eb;
+  border-radius: 7px;
+
+  padding: 0 15px;
+  height: 50px;
+  margin-bottom: 20px;
+
+  color: #8491a3;
+  background-color: white;
+}
+
+.login-input-group:focus-within {
+  border-color: #1d70ed;
+  box-shadow: 0 0 0 3px #1d70ed12;
+}
+
+.login-input-group input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #142039;
+}
+
+.login-input-group input::placeholder {
+  color: #8491a3;
+}
+
+.login-eye {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: transparent;
+  color: #8491a3;
+  cursor: pointer;
+}
+
+/* Remember Me */
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 5px;
+  margin-bottom: 28px;
+  font-size: 13px;
+}
+
+.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #657185;
+  cursor: pointer;
+}
+
+.login-options input {
+  width: 16px;
+  height: 16px;
+  accent-color: #1d70ed;
+}
+
+/* Links */
+
+.login-link {
+  border: none;
+  background: transparent;
+  color: #1765d8;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+/* Login Button */
+
+.login-button {
+  width: 100%;
+  height: 48px;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #1d70ed;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.login-button:hover {
+  background-color: #125ac7;
+}
+
+/* Footer */
+
+.login-footer {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 13px;
+  color: #7b8494;
+}
+
+.login-footer button {
+  margin-left: 6px;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .login-left {
+    display: none;
+  }
+
+  .login-right {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px;
+  }
+
+  .login-form {
+    max-width: 400px;
+  }
+.login-footer a {
+  margin-left: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+.login-error {
+  color: #e53935;
+  background-color: #ffe5e5;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.login-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+}

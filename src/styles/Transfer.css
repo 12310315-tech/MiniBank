@@ -1,0 +1,274 @@
+/* Transfer Page */
+
+.transfer-page {
+  width: 100%;
+}
+
+/* Page Header */
+
+.transfer-header {
+  margin-bottom: 25px;
+}
+
+.transfer-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #142039;
+  margin-bottom: 10px;
+}
+
+.transfer-header p {
+  color: #788497;
+  font-size: 14px;
+}
+
+/* Main Container */
+
+.transfer-container {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+/* Transfer Form */
+
+.transfer-form {
+  background-color: white;
+  border-radius: 12px;
+  padding: 30px;
+  min-width: 0;
+
+  box-shadow: 0 4px 15px #14203906;
+}
+
+/* Form Title */
+
+.transfer-form-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #1d70ed;
+  margin-bottom: 30px;
+}
+
+.transfer-form-title h3 {
+  font-size: 19px;
+  color: #142039;
+}
+
+/* Input Groups */
+
+.transfer-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  margin-bottom: 23px;
+}
+
+.transfer-input-group label {
+  color: #142039;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Inputs */
+
+.transfer-input-group input,
+.transfer-input-group textarea {
+  width: 100%;
+
+  padding: 14px 15px;
+
+  border: 1px solid #dfe4eb;
+  border-radius: 7px;
+
+  background-color: white;
+  color: #142039;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+}
+
+.transfer-input-group input {
+  height: 48px;
+}
+
+.transfer-input-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.transfer-input-group input:focus,
+.transfer-input-group textarea:focus {
+  border-color: #1d70ed;
+  box-shadow: 0 0 0 3px #1d70ed12;
+}
+
+.transfer-input-group input::placeholder,
+.transfer-input-group textarea::placeholder {
+  color: #8491a3;
+}
+
+/* Transfer Button */
+
+.transfer-button {
+  width: 100%;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #1d70ed;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.transfer-button:hover {
+  background-color: #125ac7;
+}
+
+/* Right Side */
+
+.transfer-side {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Available Balance Card */
+
+.transfer-balance-card {
+  background: linear-gradient(
+    135deg,
+    #2682fa,
+    #1462df
+  );
+
+  color: white;
+  border-radius: 12px;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.transfer-balance-card p {
+  color: #dbeaff;
+  font-size: 14px;
+}
+
+.transfer-balance-card h2 {
+  font-size: 30px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* Security Card */
+
+.transfer-security-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  box-shadow: 0 4px 15px #14203906;
+}
+
+.transfer-security-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #dff7eb;
+  color: #16a36a;
+
+  border-radius: 50%;
+}
+
+.transfer-security-card h3 {
+  color: #142039;
+  font-size: 17px;
+}
+
+.transfer-security-card p {
+  color: #788497;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Error & Success Messages */
+
+.transfer-error,
+.transfer-success {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 13px;
+  border-radius: 7px;
+
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.transfer-error {
+  background-color: #ffe5e5;
+  color: #e53935;
+}
+
+.transfer-success {
+  background-color: #dff7eb;
+  color: #16a36a;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+  .transfer-container {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .transfer-header h1 {
+    font-size: 22px;
+  }
+
+  .transfer-form {
+    padding: 18px;
+  }
+
+  .transfer-balance-card {
+    padding: 20px;
+  }
+
+  .transfer-balance-card h2 {
+    font-size: 25px;
+  }
+
+}

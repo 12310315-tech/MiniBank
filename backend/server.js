@@ -2,6 +2,7 @@ const express = require("express");
 const cors = require("cors");
 require("dotenv").config();
 
+const authRoutes = require("./routes/authRoutes");
 // Import database connection
 const db = require("./config/db");
 
@@ -14,6 +15,8 @@ app.use(cors({
 
 app.use(express.json());
 
+// Authentication routes
+app.use("/api/auth", authRoutes);
 // Home route
 app.get("/", (req, res) => {
     res.send("MiniBank Backend is running!");
@@ -52,6 +55,9 @@ const PORT = process.env.PORT || 5000;
 
 // Start server after checking MySQL
 async function startServer() {
+  if (!process.env.JWT_SECRET) {
+    throw new Error("JWT_SECRET is missing");
+}
     try {
         await db.query("SELECT 1");
 

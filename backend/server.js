@@ -3,6 +3,7 @@ const cors = require("cors");
 require("dotenv").config();
 
 const authRoutes = require("./routes/authRoutes");
+const userRoutes = require("./routes/userRoutes");
 // Import database connection
 const db = require("./config/db");
 
@@ -17,6 +18,7 @@ app.use(express.json());
 
 // Authentication routes
 app.use("/api/auth", authRoutes);
+app.use("/api/users", userRoutes);
 // Home route
 app.get("/", (req, res) => {
     res.send("MiniBank Backend is running!");
